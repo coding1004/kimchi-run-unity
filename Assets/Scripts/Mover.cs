@@ -1,0 +1,12 @@
+using UnityEngine;
+
+public class Mover : MonoBehaviour
+{
+    [Header("Settings")]
+    [SerializeField] private float moveSpeed = 1f;
+
+    void Update()
+    {
+        transform.position += Vector3.left * GameManager.Instance.CalculateGameSpeed() * Time.deltaTime;
+    }
+}
